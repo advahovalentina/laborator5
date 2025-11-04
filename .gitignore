@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+var/
+tmp/
+
+# Docker
+*.pid
+# если вдруг монтируешь локальные каталоги данных/логов, не коммитим их
+mysql-data/
+apache-logs/
+
+# WordPress медиа (если появятся локально)
+wp-content/uploads/
